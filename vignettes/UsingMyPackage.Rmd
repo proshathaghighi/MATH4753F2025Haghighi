@@ -1,0 +1,34 @@
+---
+title: "Using MATH47532025Haghighi"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{UsingMyPackage}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+
+```{r setup}
+library(MATH4753F2025Haghighi)
+```
+```{r}
+data("fire", package = "MATH4753F2025Haghighi")
+```
+```{r}
+myfun(1:10)
+
+# fit_quad
+fit_quad(fire, "DISTANCE", "DAMAGE")
+
+# mycurve
+mycurve(mu = 0, sigma = 1, a = 1)
+
+# mybin
+mybin(iter = 1000, n = 10, p = 0.7)
+```
